@@ -1,0 +1,125 @@
+.admin-container {
+    display: flex;
+    min-height: 100vh;
+    padding-top: 80px;
+    /* Navbar height */
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+.admin-sidebar {
+    width: 250px;
+    border-right: 1px solid var(--color-glass-border);
+    padding: var(--spacing-md);
+    flex-shrink: 0;
+}
+
+.admin-nav-item {
+    display: block;
+    padding: 1rem;
+    margin-bottom: 0.5rem;
+    color: var(--color-text-muted);
+    border-radius: 4px;
+    transition: all 0.2s;
+}
+
+.admin-nav-item:hover,
+.admin-nav-item.active {
+    background: var(--color-glass);
+    color: var(--color-primary);
+}
+
+.admin-content {
+    flex: 1;
+    padding: var(--spacing-md);
+    overflow-y: auto;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-md);
+}
+
+.admin-card {
+    background: var(--color-bg-soft);
+    border: 1px solid var(--color-glass-border);
+    padding: var(--spacing-md);
+    border-radius: 8px;
+    margin-bottom: var(--spacing-md);
+}
+
+.admin-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+}
+
+.stat-card {
+    background: var(--color-bg-soft);
+    border: 1px solid var(--color-glass-border);
+    padding: var(--spacing-md);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.stat-value {
+    font-size: 2rem;
+    font-family: var(--font-heading);
+    color: var(--color-primary);
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+/* Forms */
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--color-text-muted);
+}
+
+.form-control {
+    width: 100%;
+    padding: 0.75rem;
+    background: var(--color-bg);
+    border: 1px solid var(--color-glass-border);
+    color: var(--color-text);
+    font-family: var(--font-body);
+}
+
+/* Tables */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.data-table th,
+.data-table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--color-glass-border);
+}
+
+.data-table th {
+    color: var(--color-text-muted);
+    font-weight: 500;
+}
+
+.action-btn {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.8rem;
+    margin-right: 0.5rem;
+    border: 1px solid var(--color-glass-border);
+    border-radius: 4px;
+}
+
+.action-btn.delete {
+    color: #ff4d4d;
+    border-color: rgba(255, 77, 77, 0.3);
+}

@@ -1,0 +1,77 @@
+.product-card {
+    position: relative;
+    cursor: pointer;
+    /* We use CSS nesting or just standard parent-child selectors */
+}
+
+.product-image-container {
+    position: relative;
+    width: 100%;
+    padding-top: 133%;
+    /* 3:4 Aspect Ratio */
+    overflow: hidden;
+    background-color: var(--color-bg-soft);
+    margin-bottom: var(--spacing-sm);
+}
+
+.product-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-smooth);
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.1);
+}
+
+.add-to-cart-btn {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem;
+    background: var(--color-text);
+    /* Inverted for contrast */
+    color: var(--color-bg);
+    font-family: var(--font-body);
+    text-transform: uppercase;
+    font-weight: 600;
+    transform: translateY(100%);
+    transition: transform var(--transition-fast);
+    text-align: center;
+}
+
+.product-card:hover .add-to-cart-btn {
+    transform: translateY(0);
+}
+
+.add-to-cart-btn:hover {
+    background: var(--color-primary);
+    color: var(--color-text);
+    /* White text on gold */
+}
+
+.product-info {
+    text-align: center;
+    transition: opacity var(--transition-fast);
+}
+
+.product-category {
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--color-text-muted);
+    margin-bottom: var(--spacing-xs);
+}
+
+.product-name {
+    font-size: 1.25rem;
+    font-family: var(--font-heading);
+    color: var(--color-text);
+    margin-bottom: 0px;
+}
